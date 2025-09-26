@@ -1,0 +1,1 @@
+[{"packageFamilyName":"Microsoft.6365217CE6EB4_8wekyb3d8bbwe","paths":["/identity*","/alerts","/devices","/dashboard","/notificationSettings","/staledevice","/applauncher*"],"excludePaths":["/api/*"]}]
